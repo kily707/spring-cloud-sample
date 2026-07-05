@@ -1,0 +1,2 @@
+# 这是 service-provider 的配置文件（由 Config Server 提供）
+message: "Hello from Config Server for service-provider"

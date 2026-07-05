@@ -1,0 +1,13 @@
+server:
+  port: 8888
+
+spring:
+  application:
+    name: config-server
+
+  cloud:
+    config:
+      server:
+        native:
+          # 从本模块 classpath 下的 config-repo 读取配置，也可以改为 file:../config-repo
+          search-locations: classpath:/config-repo
